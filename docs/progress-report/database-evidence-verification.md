@@ -1,4 +1,4 @@
-# Database evidence work — 21 October 2026
+# Database evidence work (21 October 2026)
 
 Implemented on `feature/core-features` following the user's approval of database-focused improvements, the specific Kaggle download/inspection and then the concrete three-table historical import design. No commit or push was made.
 

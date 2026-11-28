@@ -1,4 +1,4 @@
-# Difficulty reward bonuses — 21 October 2026
+# Difficulty reward bonuses (21 October 2026)
 
 Implemented the user's requested Medium/Hard shiny and legendary bonuses. Increased legendary odds come from the common tier, keeping each rarity distribution at 100%:
 

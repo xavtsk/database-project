@@ -1,4 +1,4 @@
-# Last used battle team — 21 October 2026
+# Last used battle team (21 October 2026)
 
 New battle setup preselects the selected trainer's most recently used team that still exists and has members. It uses the existing newest-first MongoDB battle history, now including `team_id`. No new preference table, migration or browser-only storage is needed. If none of the latest 50 battles references an available non-empty team, the first non-empty saved team is selected. With no usable teams, the placeholder remains and starting a battle stays disabled. The server still validates team ownership and eligibility on submission.
 

@@ -1,4 +1,4 @@
-# Playable prototype verification — 2026-09-22
+# Playable prototype verification (2026-09-22)
 
 Branch: `feature/core-features`. No merge or push was performed.
 

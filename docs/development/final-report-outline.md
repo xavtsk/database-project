@@ -10,7 +10,7 @@ references and appendix are excluded. The suggested allocations below total
 nine pages, leaving a page for layout variation. Do not use the appendix to
 hide essential design/implementation explanations.
 
-## 1. Problem, application and datasets — about 1 page
+## 1. Problem, application and datasets (about 1 page)
 
 Explain the user questions: which Pokémon fit a collection/team, what weaknesses
 the roster has, how to choose improvements within budget, and what the user's
@@ -27,7 +27,7 @@ Evidence: [data/query guide](../database-design/database-evidence.md),
 [historical design](../database-design/historical-import-proposal.md),
 [fresh counts](../progress-report/rubric-data-snapshot.json).
 
-## 2. Architecture and data flow — about 0.75 page
+## 2. Architecture and data flow (about 0.75 page)
 
 Include the current parts of the [architecture](../diagrams/application-architecture.md),
 omitting or clearly labelling the planned progression extension. Explain the
@@ -35,7 +35,7 @@ browser/Flask/DBMS boundary, SQL catalogue/ownership and MongoDB snapshots/event
 Explain how a battle reads a SQL roster and produces a MongoDB document.
 Clearly distinguish current local profiles from secure public authentication.
 
-## 3. Relational design and implementation — about 2.25 pages
+## 3. Relational design and implementation (about 2.25 pages)
 
 - Insert a readable [ER diagram](../diagrams/relational-er.md) and explain
   cardinality/participation, species versus owned copies and selected moves.
@@ -55,7 +55,7 @@ Clearly distinguish current local profiles from secure public authentication.
 - Identify ordinary views, CTEs, NOT EXISTS, aggregates and window ranking by
   their useful purpose. Keep full SQL listings in the source/appendix.
 
-## 4. NoSQL design and implementation — about 2 pages
+## 4. NoSQL design and implementation (about 2 pages)
 
 Include the [MongoDB model](../diagrams/mongodb-model.md) and one real document
 from an isolated demonstration database. Explain initial snapshots, current
@@ -70,7 +70,7 @@ rates with sample size and exclusions. Describe revision-based conditional
 replacement during a turn. This section must demonstrate substantial MongoDB
 work, not just state that JSON is flexible.
 
-## 5. Cross-database correctness and comparison — about 0.75 page
+## 5. Cross-database correctness and comparison (about 0.75 page)
 
 Explain the reward's SQL transaction followed by MongoDB delivery-marker
 update. Describe the failure window and unique award identity used for repair.
@@ -90,7 +90,7 @@ Use these comparison dimensions, with actual code/examples:
 Neither store is universally better. Explain why this workload split is
 appropriate and where the trade-offs or alternatives lie.
 
-## 6. Evaluation and results — about 1.5 pages
+## 6. Evaluation and results (about 1.5 pages)
 
 Separate four kinds of evidence:
 
@@ -114,7 +114,7 @@ For analytics, state what the current data can support: 70 completed battles,
 snapshot time. Counts will change. Show a real populated pair/filter and its
 sample size; do not aggregate unrelated rules into an unexplained prediction.
 
-## 7. Reflection, limitations and conclusion — about 0.75 page
+## 7. Reflection, limitations and conclusion (about 0.75 page)
 
 Discuss simplified mechanics, non-calibrated prediction, source differences,
 small/uneven cohorts, local profile security, cross-store repair, ownership

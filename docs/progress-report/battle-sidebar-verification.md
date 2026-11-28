@@ -1,4 +1,4 @@
-# Battle controls beside the arena — 21 October 2026
+# Battle controls beside the arena (21 October 2026)
 
 ## Follow-up: remove duplicate turn summary
 

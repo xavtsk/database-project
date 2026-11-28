@@ -255,7 +255,7 @@ Code: [history and summaries](../../backend/analytics/service.py),
 | Source | Role | Important preparation or limitation |
 | --- | --- | --- |
 | PokéAPI | Reference species, types, stats and eligible damaging moves | Cached source JSON is checked and transformed into related SQL tables. The playable scope is the original 151 species; project move-pool overrides are explicitly labelled. |
-| Kaggle “Pokémon—Weedle's Cave” | Separate historical SQL dataset with source records, reviewed species mappings and ordered combat results | External IDs are mapped explicitly; unresolved forms/names are kept unresolved. Duplicate copies remain traceable but are excluded from evidence counts. Outcomes came from the source's custom algorithm. |
+| Kaggle “Pokémon - Weedle's Cave” | Separate historical SQL dataset with source records, reviewed species mappings and ordered combat results | External IDs are mapped explicitly; unresolved forms/names are kept unresolved. Duplicate copies remain traceable but are excluded from evidence counts. Outcomes came from the source's custom algorithm. |
 | Our simulator | MongoDB battle snapshots, turns and outcomes | Results depend on our simplified rules, participants, moves, decisions and difficulty. Small samples have limited predictive value. |
 
 > We do not assume that two sources with Pokémon names describe identical

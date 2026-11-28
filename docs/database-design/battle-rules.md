@@ -1,4 +1,4 @@
-# INF2003 Group 13 — battle rules v2
+# INF2003 Group 13: battle rules v2
 
 The implementation follows the approved [proposal](playable-prototype-proposal.md), with the damage pacing fix requested on 2026-09-23. These are simplified project rules, not the complete official battle engine.
 

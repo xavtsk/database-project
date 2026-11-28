@@ -1,4 +1,4 @@
-# Own-battle 1v1 matchups — 21 October 2026
+# Own-battle 1v1 matchups (21 October 2026)
 
 Replaced the visible external 1v1 panel with **1v1 matchups from your battles**, using MongoDB simulator logs for the currently selected trainer. No external battle rows are mixed into the result. Existing historical SQL tables, import tooling and the historical API are preserved for the group's earlier database work.
 

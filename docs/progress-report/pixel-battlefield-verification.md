@@ -1,4 +1,4 @@
-# Pixel battlefield and sprite placement — 21 October 2026
+# Pixel battlefield and sprite placement (21 October 2026)
 
 Replaced the stretched gradient arena with an original pixel-art meadow: block clouds, a layered tree line, grass texture and stepped grass platforms. Both SVG assets are local, contain no external references and use crisp edges. No image-generation service, asset download, new dataset or dependency is required.
 

@@ -1,4 +1,4 @@
-# Collection layout and miss displays — 21 October 2026
+# Collection layout and miss displays (21 October 2026)
 
 ## Latest layout adjustment
 

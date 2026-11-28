@@ -1,4 +1,4 @@
-# Attack effectiveness messages — 21 October 2026
+# Attack effectiveness messages (21 October 2026)
 
 The collection's `Owned #` is the SQL primary key for an individual owned copy. Two copies of the same species have different IDs so team membership, shiny status and rewards can refer to the correct instance. It does not indicate a level or rarity.
 

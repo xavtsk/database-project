@@ -1,4 +1,4 @@
-# Collection limits and shiny rewards — 21 October 2026
+# Collection limits and shiny rewards (21 October 2026)
 
 Implemented the requested six normal plus six shiny copies per non-legendary species, one of each legendary species per team across both variants, rerolls for full reward variants, grouped collection cards and shiny animations. Legendary collection copies remain unlimited, as clarified in the question/answer. Existing collections are preserved.
 

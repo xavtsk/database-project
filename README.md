@@ -1,4 +1,4 @@
-# PokéDB — INF2003 Group 13
+# PokéDB: INF2003 Group 13
 
 PokéDB is a Pokémon collection, team analysis and battle-history application built with Flask, MySQL and MongoDB. It supports the original 151 species, saved teams built from owned copies, simplified battles and database-computed analytics.
 

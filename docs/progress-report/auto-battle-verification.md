@@ -1,4 +1,4 @@
-# Auto Battle and animation verification — 21 October 2026
+# Auto Battle and animation verification (21 October 2026)
 
 Implemented the user's request for an optional auto-battle controller and animations within the existing turn-based arena. Work stays on `feature/core-features`; no commit or push was made. The workspace was clean at the start of this change.
 

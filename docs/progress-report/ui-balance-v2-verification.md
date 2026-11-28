@@ -1,4 +1,4 @@
-# INF2003 Group 13 — UI and battle balance verification
+# INF2003 Group 13: UI and battle balance verification
 
 The prototype now displays INF2003 Group 13, with a red, yellow and blue Pokémon theme, type-coloured cards and moves, and a stadium background for battles.
 

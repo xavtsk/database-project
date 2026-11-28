@@ -1,4 +1,4 @@
-# Sequential battle messages — 22 October 2026
+# Sequential battle messages (22 October 2026)
 
 Added one compact message box beneath the pixel arena. It shows saved events individually in their actual order: player move, enemy move, damage, effectiveness or miss, recoil, fainting and switching. The combined paragraph summarizing both attacks remains removed. The complete history stays in the Battle log below.
 
