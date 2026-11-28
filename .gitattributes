@@ -1,2 +1,5 @@
 # Assessor source exports do not need collaboration-agent instructions.
 AGENTS.md export-ignore
+
+# Preserve the downloaded CSV bytes used by the source hash checks on Windows.
+/data/raw/historical/weedles_cave/*.csv -text
